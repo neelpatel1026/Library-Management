@@ -58,3 +58,4 @@ alter table public.attendance_logs
 -- Step 4: Grant execute permission
 grant execute on function public.auto_close_open_sessions() to authenticated;
 grant execute on function public.auto_close_open_sessions() to anon;
+
